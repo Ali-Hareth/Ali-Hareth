@@ -64,11 +64,11 @@ I'm a Computer Engineering student at Chalmers who likes building things people 
 <!-- shipped:start -->
 | Repo | Latest commit | When |
 | --- | --- | --- |
+| [**wolf-of-chalmers**](https://github.com/Ali-Hareth/wolf-of-chalmers) | [Add docs/bilder/promo-poster.jpg](https://github.com/Ali-Hareth/wolf-of-chalmers/commit/aa51e4359a65fc66ab1d9d2f125d9e1e190ab071) | today |
 | [**quantum-portfolio**](https://github.com/Ali-Hareth/quantum-portfolio) | [Quantum Portfolio: portfolio optimisation and risk analytics in Str...](https://github.com/Ali-Hareth/quantum-portfolio/commit/e50046586509d2d2e15bf089282a14356163b69e) | today |
 | [**date-it-website**](https://github.com/Ali-Hareth/date-it-website) | [Add showcase README](https://github.com/Ali-Hareth/date-it-website/commit/3d7a2e50f46633895738a37b6ac7322d924e02b6) | today |
 | [**agent-orchestrator**](https://github.com/Ali-Hareth/agent-orchestrator) | [Publish agent orchestrator](https://github.com/Ali-Hareth/agent-orchestrator/commit/4269e2dbce5f27b6e0bc165de2674393bcfe0835) | today |
 | [**alihareth-portfolio**](https://github.com/Ali-Hareth/alihareth-portfolio) | [Lägg till type Project enligt datamodellen](https://github.com/Ali-Hareth/alihareth-portfolio/commit/36e4517f460117d864196ac15af5f37ba44f2b32) | 2 days ago |
-| [**Kcal-Scan**](https://github.com/Ali-Hareth/Kcal-Scan) | [Add KcalScan app](https://github.com/Ali-Hareth/Kcal-Scan/commit/3342a2bad860d899f8a2d88f06f34d70e6ccdf82) | 4 mo ago |
 <!-- shipped:end -->
 
 <sub>Updated daily by a GitHub Action in this repo.</sub>
