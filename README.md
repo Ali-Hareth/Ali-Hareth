@@ -74,11 +74,11 @@ I'm a Computer Engineering student at Chalmers who likes building things people 
 <!-- shipped:start -->
 | Repo | Latest commit | When |
 | --- | --- | --- |
-| [**alihareth-portfolio**](https://github.com/Ali-Hareth/alihareth-portfolio) | [Write a real README](https://github.com/Ali-Hareth/alihareth-portfolio/commit/79f9374ac0c326dbe780aa326c2bc5c82c4b0b86) | today |
-| [**julkalendern**](https://github.com/Ali-Hareth/julkalendern) | [Julkalendern: a Christmas quiz for the TV and everyone's phones](https://github.com/Ali-Hareth/julkalendern/commit/8f1de169aeca632f555283955f1d7d33244710bb) | today |
-| [**wolf-of-chalmers**](https://github.com/Ali-Hareth/wolf-of-chalmers) | [Add docs/bilder/promo-poster.jpg](https://github.com/Ali-Hareth/wolf-of-chalmers/commit/aa51e4359a65fc66ab1d9d2f125d9e1e190ab071) | 23 days ago |
-| [**quantum-portfolio**](https://github.com/Ali-Hareth/quantum-portfolio) | [Quantum Portfolio: portfolio optimisation and risk analytics in Str...](https://github.com/Ali-Hareth/quantum-portfolio/commit/e50046586509d2d2e15bf089282a14356163b69e) | 23 days ago |
-| [**date-it-website**](https://github.com/Ali-Hareth/date-it-website) | [Add showcase README](https://github.com/Ali-Hareth/date-it-website/commit/3d7a2e50f46633895738a37b6ac7322d924e02b6) | 23 days ago |
+| [**alihareth-portfolio**](https://github.com/Ali-Hareth/alihareth-portfolio) | [Write a real README](https://github.com/Ali-Hareth/alihareth-portfolio/commit/79f9374ac0c326dbe780aa326c2bc5c82c4b0b86) | yesterday |
+| [**julkalendern**](https://github.com/Ali-Hareth/julkalendern) | [Julkalendern: a Christmas quiz for the TV and everyone's phones](https://github.com/Ali-Hareth/julkalendern/commit/8f1de169aeca632f555283955f1d7d33244710bb) | yesterday |
+| [**wolf-of-chalmers**](https://github.com/Ali-Hareth/wolf-of-chalmers) | [Add docs/bilder/promo-poster.jpg](https://github.com/Ali-Hareth/wolf-of-chalmers/commit/aa51e4359a65fc66ab1d9d2f125d9e1e190ab071) | 24 days ago |
+| [**quantum-portfolio**](https://github.com/Ali-Hareth/quantum-portfolio) | [Quantum Portfolio: portfolio optimisation and risk analytics in Str...](https://github.com/Ali-Hareth/quantum-portfolio/commit/e50046586509d2d2e15bf089282a14356163b69e) | 24 days ago |
+| [**date-it-website**](https://github.com/Ali-Hareth/date-it-website) | [Add showcase README](https://github.com/Ali-Hareth/date-it-website/commit/3d7a2e50f46633895738a37b6ac7322d924e02b6) | 24 days ago |
 <!-- shipped:end -->
 
 <sub>Updated daily by a GitHub Action in this repo.</sub>
